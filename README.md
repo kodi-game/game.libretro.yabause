@@ -6,7 +6,7 @@ Yabause stands for Yet Another Buggy And Uncomplete Saturn Emulator. Yabause can
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
