@@ -35,23 +35,23 @@ msgstr "Omisión de fotogramas"
 
 msgctxt "#30002"
 msgid "Force HLE BIOS (Restart Required)"
-msgstr "Forzar BIOS HLE (Requiere Reiniciar)"
+msgstr "Forzar BIOS HLE (es necesario reiniciar)"
 
 msgctxt "#30003"
 msgid "Add-on Cartridge (Restart Required)"
-msgstr "Cartucho de Expansión (Requiere Reiniciar)"
+msgstr "Cartucho de expansión (es necesario reiniciar)"
 
 msgctxt "#30004"
 msgid "6Player Adaptor on Port 1"
-msgstr "Adaptador para Seis Jugadores en el Puerto 1"
+msgstr "Adaptador para seis jugadores en el puerto 1"
 
 msgctxt "#30005"
 msgid "6Player Adaptor on Port 2"
-msgstr "Adaptador para Seis Jugadores en el Puerto 2"
+msgstr "Adaptador para seis jugadores en el puerto 2"
 
 msgctxt "#30006"
 msgid "Number of Threads (Restart Required)"
-msgstr "Número de Hilos (Requiere Reiniciar)"
+msgstr "Número de hilos (es necesario reiniciar)"
 
 msgctxt "#30007"
 msgid "Skip frames to improve performance."
@@ -87,7 +87,7 @@ msgstr "Activa un multitap conectado en el puerto 2."
 
 msgctxt "#30015"
 msgid "Depending on your CPU, changing this value can improve performance."
-msgstr "Según la CPU, cambiar este valor puede mejorar el rendimiento."
+msgstr "Este valor puede mejorar el rendimiento en función de tu CPU."
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"

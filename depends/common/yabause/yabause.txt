@@ -1,1 +1,1 @@
-yabause https://github.com/libretro/yabause/archive/8926b0c6c347f8c5c755911ddb0ac695420ffbf8.tar.gz
+yabause https://github.com/libretro/yabause/archive/80f30ebb54f5799b5eab577cef4fffb94c9f5ece.tar.gz
